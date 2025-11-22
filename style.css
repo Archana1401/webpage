@@ -1,0 +1,120 @@
+.image{
+   height:80vh;
+   width:100vw;
+   background-image: url('https://www.w3schools.com/w3images/parallax1.jpg');
+   background-size: cover;
+}
+
+.para1{
+    margin-left: 800px;
+    margin-top: -350px;
+    padding:10px;
+    width: 300px;
+    
+    
+ 
+    }
+    .images{
+        width:300px;
+        height:300px;
+        margin-left: 300px;
+        margin-top: -9px;
+    }
+    .paragraph{
+        margin-left: 300px;
+        
+    }
+   
+
+.div1{
+    text-align: center;
+}
+
+.sec{
+    background-image: url('https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcTwQ4b00yOchb8UwwdyYqd4f42N3j6xG0LJ-t4besAQE_Xkc-neKgOBoTQ&s');
+    height:1000px;
+    width:100%;
+    background-repeat: no-repeat;
+    background-size: cover;
+
+}
+
+.nav1{
+    background-color: black;
+    color: white;
+
+}
+.p1{
+    margin-left:300px ;
+    margin-top: -50px;
+}
+.p2{
+     margin-left:600px ;
+    margin-top: -60px;
+    
+}
+.p3{
+     margin-left:900px ;
+    margin-top: -70px;
+    
+}
+.heading{
+    color:white;
+    text-align: center;
+
+}
+
+.mywork{
+    text-align: center;
+}
+img{
+    text-align: center;
+    height:200px;
+    width:200px;
+}
+button{
+    text-align: center;
+    
+    padding:10px;
+}
+
+.contact{
+    background-image: url('https://www.w3schools.com/w3images/parallax3.jpg');
+    width:1550px;
+    height: 500px;
+    background-size: cover;
+    text-align: center;
+    color:white;
+}
+
+.last{
+    color:white;
+    background-color:grey;
+    text-align: center;
+}
+.last:hover{
+    background-color: black;
+}
+
+.forms{
+    margin-left:500px;
+    margin-top: -200px;
+    padding:10px;
+}
+
+#divv{
+    text-align: center;
+}
+.btn1{
+     background-color: black;
+     color:white;
+}
+.btn1:hover{
+    background-color: grey;
+    color:black
+}
+
+input::placeholder{
+    text-align: center;
+    color:white
+}
